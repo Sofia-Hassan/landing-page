@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root{
+  --header-bgcolor: #1F2937;
+  --button-color: #3882F6;
+  --font: Roboto, sans-serif;
+  --light-fontcolor: #f9faf8;
+  --dark-fcolor: #1f2937;
+  --gray-fcolor: #e5e7eb;
+  --mainHeading: 900 48px var(--font);
+  --heading: 300 36px var(--font);
+  --subtext: 18px var(--font);
+
+
+}
+body{
+  font-family: var(--font);
+  margin: 0;
+}
+h1{
+  font: var(--mainHeading);
+  color: var(--light-fontcolor);
+  margin-bottom: 15px;
+}
+
+.logo{
+  color: var(--light-fontcolor);
+  font-size: 24px;
+}
+header, footer{
+  background-color: var(--header-bgcolor);
+  
+}
+
+nav, .container{
+  display: flex;
+  width: 80%;
+  margin: 0 auto;
+}
+
+nav{
+  justify-content: space-between;
+}
+.container{
+  align-items: center;
+  padding-bottom: 30px;
+  gap: 20px;
+}
+.container img{
+  width: 400px;
+  background-color: #e5e7eb;
+  height: 200px;
+}
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+nav a, header p{
+  color: var(--gray-fcolor);
+  text-decoration: none;
+  font: var(--subtext);
+}
+
+button{
+  border-color: var(--button-color);
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  color: var(--light-fontcolor);
+  background-color: var(--button-color);
+  font-weight: bold;
+}
