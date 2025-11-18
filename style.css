@@ -2,10 +2,10 @@
 
 :root{
   --header-bgcolor: #1F2937;
+  --dark-fcolor: #1f2937;
   --button-color: #3882F6;
   --font: Roboto, sans-serif;
   --light-fontcolor: #f9faf8;
-  --dark-fcolor: #1f2937;
   --gray-fcolor: #e5e7eb;
   --mainHeading: 900 48px var(--font);
   --heading: 36px var(--font);
@@ -123,4 +123,26 @@ footer {
   margin-top: 0;
   font-size: 24px;
   color: var(--dark-fcolor);
+}
+
+
+.action{
+  color: var(--light-fontcolor);
+  background-color: var(--button-color);
+  border-radius: 10px;
+  padding: 30px;
+  margin: 5% 10%;
+  justify-content: space-around;
+}
+
+.action button{
+  border-color: var(--light-fontcolor);
+  flex-shrink: 0;
+}
+
+.action p{
+  margin-top: 0;
+}
+.action h3{
+  margin-bottom: 8px;
 }
